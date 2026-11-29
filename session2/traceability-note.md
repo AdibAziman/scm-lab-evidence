@@ -9,3 +9,5 @@
 | Merge result | Target branch, merge commit ID and date |
 | Affected files | Paths changed by the pull request |
 | Verification | Acceptance criteria checked and their results |
+
+Record dates as YYYY-MM-DD. Include a timezone when recording a time. Use direct links to the issue, pull request and review evidence.
